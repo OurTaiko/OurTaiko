@@ -398,26 +398,6 @@ section.band:not(.alt) .tile {
   --secondary: #a1a1a6;
   --link: #2997ff;
 }
-.product .net-icon {
-  display: grid;
-  place-items: center;
-  color: #fff;
-  background: linear-gradient(150deg, #3fc1e0, #1777b8 55%, #5b3fd6);
-}
-.product .net-icon svg {
-  width: 40px;
-  height: 40px;
-}
-.hero .net-icon svg {
-  width: 62px;
-  height: 62px;
-}
-.hero .net-icon {
-  display: grid;
-  place-items: center;
-  color: #fff;
-  background: linear-gradient(150deg, #3fc1e0, #1777b8 55%, #5b3fd6);
-}
 .product .app-icon {
   width: 72px;
   height: 72px;

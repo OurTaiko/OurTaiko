@@ -16,7 +16,7 @@ function Home() {
         <div className="wrap">
           <img
             className="app-icon"
-            src="/images/play-icon.webp"
+            src="/images/ourtaiko-icon.webp"
             width="112"
             height="112"
             alt=""
@@ -68,9 +68,13 @@ function Home() {
         </article>
 
         <article className="product" aria-labelledby="net-title">
-          <div className="app-icon net-icon" aria-hidden="true">
-            {icons.globe}
-          </div>
+          <img
+            className="app-icon"
+            src="/images/net-icon.webp"
+            width="72"
+            height="72"
+            alt=""
+          />
           <h3 id="net-title">OurTaikoNet</h3>
           <p className="product-tagline">{t("net.tagline")}</p>
           <p className="product-description">{t("net.description")}</p>
