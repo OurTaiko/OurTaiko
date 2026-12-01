@@ -44,9 +44,13 @@ function Net() {
     >
       <header className="hero" id="top">
         <div className="wrap">
-          <div className="app-icon net-icon" aria-hidden="true">
-            {icons.globe}
-          </div>
+          <img
+            className="app-icon"
+            src="/images/net-icon.webp"
+            width="112"
+            height="112"
+            alt=""
+          />
           <h1>OurTaikoNet</h1>
           <p className="tagline">{t("hero.tagline")}</p>
           <p className="lead">{t("hero.description")}</p>

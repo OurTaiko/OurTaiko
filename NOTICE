@@ -4,8 +4,9 @@ Design: follows the website of RhythmHub (https://github.com/sparkbarry/RhythmHu
 `site/`). The language icon is Fluent UI System Icons "translate_24_regular",
 © Microsoft, MIT License.
 
-Brand icons: existing OurTaiko icons, originally copied from the Fanmade frontend.
-OurTaikoEdit icon: from RhythmHub's launcher assets (Assets/Games/OurTaikoEdit.png).
+Brand and product icons (favicon, public/icons/, public/images/*-icon.webp,
+public/images/edit/icon.webp): the OurTaiko icon set, sources in the
+workspace's ArtSources/icons/.
 OurTaikoEdit screenshots (public/images/edit/): taken by OurTaikoEdit's own
 headless UI tests, cropped to remove the status bar.
 
